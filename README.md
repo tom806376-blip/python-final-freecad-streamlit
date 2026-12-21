@@ -60,3 +60,8 @@ python computer_vision\car_tracking.py 影片.mp4
 - Machine-Parts — https://github.com/pascal369/Machine-Parts
 - Streamlit 文件 — https://docs.streamlit.io/
 - Remove an image background — https://bgremoval.streamlit.app/
+
+## 線上展示
+
+- Streamlit 網站：https://tom806376-blip-python-final-freecad-streamlit-template-8vocev.streamlit.app/
+- GitHub repository：https://github.com/tom806376-blip/python-final-freecad-streamlit
