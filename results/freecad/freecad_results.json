@@ -1,0 +1,36 @@
+{
+  "default": {
+    "volume_cm3": 151.91815297877696,
+    "estimate_cm3": 155.7259124470661,
+    "steel_g": 1192.5575008833991,
+    "aluminum_g": 410.1790130426978,
+    "is_valid": true,
+    "is_closed": true,
+    "solids": 1,
+    "bbox_mm": [
+      120.0,
+      90.0,
+      30.0
+    ],
+    "stl_facets": 5094
+  },
+  "variant": {
+    "params": {
+      "boss_diameter": 70.0,
+      "bore_diameter": 40.0
+    },
+    "volume_cm3": 157.48199568417135,
+    "estimate_cm3": 161.4734313987035,
+    "steel_g": 1236.233666120745,
+    "aluminum_g": 425.20138834726265,
+    "is_valid": true,
+    "is_closed": true,
+    "solids": 1,
+    "bbox_mm": [
+      120.0,
+      90.0,
+      30.0
+    ],
+    "stl_facets": 5098
+  }
+}
