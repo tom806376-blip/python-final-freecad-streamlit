@@ -16,9 +16,12 @@ from PIL import Image
 
 def remove_background_rembg(image: Image.Image) -> Image.Image:
     """用 rembg 去背，回傳 RGBA 透明背景影像。未安裝時拋出 ImportError。"""
-    from rembg import remove  # 延遲載入，沒裝也不影響其他功能
+    from rembg import new_session, remove  # 延遲載入，沒裝也不影響其他功能
 
-    return remove(image.convert("RGB"))
+    # 明確指定 u2net：rembg 新版預設模型 bria-rmbg 接近 1GB，
+    # 在一般筆電上容易過慢或記憶體不足，u2net（約 170MB）較適合課堂展示。
+    session = new_session("u2net")
+    return remove(image.convert("RGB"), session=session)
 
 
 def remove_background_grabcut(image: Image.Image) -> Image.Image:

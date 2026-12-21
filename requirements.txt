@@ -4,5 +4,5 @@ plotly
 Pillow
 numpy
 opencv-python
-rembg
+rembg[cpu]
 ultralytics
